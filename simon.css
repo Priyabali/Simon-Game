@@ -1,0 +1,121 @@
+/* 🎨 Overall body styling */
+body {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at center, #222 0%, #000 100%);
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* 🏷️ Title and subtitle styling */
+h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  color: #ffdf6c;
+  text-shadow: 0 0 20px rgba(255, 223, 108, 0.7);
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+h3 {
+  margin-top: 30px;
+  font-weight: 500;
+  color: #ffdf6c;
+  text-shadow: 0 0 10px rgba(255, 223, 108, 0.5);
+}
+
+/* 🎮 Button container styling */
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🔘 Button rows */
+.line-one,
+.line-two {
+  display: flex;
+  gap: 20px;
+}
+
+/* 🎯 Simon buttons */
+.btn {
+  height: 150px;
+  width: 150px;
+  border-radius: 20%;
+  border: 6px solid #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+  font-size: 24px;
+  color: transparent; /* hide numbers for cleaner UI */
+}
+
+/* 🌈 Color themes for each button */
+.red {
+  background-color: #ff6b6b;
+}
+.yellow {
+  background-color: #f7e967;
+}
+.purple {
+  background-color: #9d7be2;
+}
+.green {
+  background-color: #57e690;
+}
+
+/* 🌟 Glow effect when flashing or clicked */
+.btn:active,
+.btn.flash {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px 10px rgba(255, 255, 255, 0.7);
+}
+
+/* 💫 Smooth transition animation */
+.btn {
+  transition: transform 0.2s, box-shadow 0.3s, background-color 0.3s;
+}
+
+/* 🔴 Game Over flash effect */
+/* 🔴 Game Over effect styling */
+body.game-over {
+  background: radial-gradient(circle at center, #5a0000 0%, #000 100%);
+  transition: background 0.4s ease;
+}
+
+h2.game-over-text {
+  color: #ff4c4c;
+  text-shadow: 0 0 15px #ff4c4c, 0 0 25px #ff0000;
+  animation: shake 0.4s ease;
+}
+
+/* 💥 Shake animation for text when game over */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-10px); }
+  40%, 80% { transform: translateX(10px); }
+}
+
+
+/* 📱 Responsive layout */
+@media (max-width: 600px) {
+  .btn {
+    height: 100px;
+    width: 100px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
